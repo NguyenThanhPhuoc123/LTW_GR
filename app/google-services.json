@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69140161194",
+    "project_id": "btandroi",
+    "storage_bucket": "btandroi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69140161194:android:4e190ccfa3d045f45ce6d3",
+        "android_client_info": {
+          "package_name": "com.example.computerselling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWxa-ROzsCogIwFQDpcJiu9znvq8u4YJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
